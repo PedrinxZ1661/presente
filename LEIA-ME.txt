@@ -1,0 +1,14 @@
+COMO PUBLICAR PELO CELULAR — GRATUITAMENTE
+
+1. Baixe e extraia este ZIP.
+2. Entre em https://github.com/ e crie uma conta (se ainda não tiver).
+3. Toque no + e crie um novo repositório chamado, por exemplo, presente-sofia.
+4. Deixe o repositório como PUBLIC.
+5. Envie os 3 arquivos: index.html, foto1.webp e foto2.webp.
+6. No repositório, vá em Settings > Pages.
+7. Em Source, escolha Deploy from a branch.
+8. Escolha a branch main e a pasta / (root), depois salve.
+9. Espere alguns minutos. O GitHub vai mostrar o endereço do seu site.
+10. Mande esse link para a Sofia. 💙
+
+A música está incorporada pelo YouTube. No celular, ela precisa ser iniciada pelo player por causa das regras de reprodução automática dos navegadores.
